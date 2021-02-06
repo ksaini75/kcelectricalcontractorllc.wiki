@@ -1,1 +1,1 @@
-Welcome to the kcelectricalcontractorllc wiki!
+![](https://lh3.googleusercontent.com/-XWyDBd1BVc4/YB4Ikg02aWI/AAAAAAAAWTE/KE3BmG4musUjJqpNoyqfKfpWL5v58oscgCK8BGAsYHg/s0/Ken%2527s%2BWebsite%2BMockUP.V1.png)
